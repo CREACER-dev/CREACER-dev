@@ -14,9 +14,10 @@ Estudiante de Ingeniería de Software en la Universidad Manuela Beltrán (Bogot�
 - [Guia6-Colas](https://github.com/CREACER-dev/Guia6-Colas): cola enlazada genérica.
 - [EjercicioLogica_BuscarPareja](https://github.com/CREACER-dev/EjercicioLogica_BuscarPareja): búsqueda con dos punteros en un arreglo ordenado.
 
-**Herramientas propias**
+**Herramientas propias** (desarrollo asistido por IA)
 
-- [azure-mirador](https://github.com/CREACER-dev/azure-mirador): tableros y acciones sobre Azure DevOps (React, Node y Google Apps Script). Desarrollo asistido por IA.
+- [mis-gastos](https://github.com/CREACER-dev/mis-gastos): aplicación web multiusuario de finanzas personales, con pruebas de humo en Playwright (Cloudflare Workers, Hono y D1).
+- [azure-mirador](https://github.com/CREACER-dev/azure-mirador): tableros y acciones sobre Azure DevOps (React, Node y Google Apps Script).
 
 **Electrónica**
 
